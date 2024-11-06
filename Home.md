@@ -563,13 +563,13 @@ Je peux modifier les informations des salariés existant
 
 Back Log : 
 
-Code d’identification : 001
+Code d’identification : 001 - FAIT
 Titre : Envoie de mail suite à un refus d’absence
 
 Code d’identification : 002
 Titre : Envoie de mail suite à une validation d’absence
 
-Code d’identification : 003
+Code d’identification : 003 - FAIT
 Titre : Bouton de navigation vers la page planning
 
 Code d’identification : 004
