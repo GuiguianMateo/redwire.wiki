@@ -7,12 +7,12 @@
 8
 ### Description :
 
-En tant que gestionnaire,
-Je veux qu’un remplaçant soit automatiquement assigné en cas d’absence
+En tant que responsable d'équipe,
+Je veux pouvoir assigné un remplaçant lors de la validation d'une d’absence
 Afin d’assurer la continuité des opérations.
 ### Règle de gestion :
 
-Les remplaçants sont définis à l’avance pour chaque employé ou poste.
+Les remplaçants potentiels sont les membres de son équipe.
 Une notification est envoyée au remplaçant une fois l’absence validée.
 
 ### Critère d'acceptation :
