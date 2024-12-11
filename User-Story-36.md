@@ -2,9 +2,6 @@
 ## Identification :
 
 036
-## Titre :
-
-Assignation d’un remplaçant automatique
 ## Valeurs métier :
 
 8
