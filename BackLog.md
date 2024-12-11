@@ -6,10 +6,10 @@ Titre : Envoie de mail suite à un refus d’absence
 ## Code d’identification : 002
 Titre : Envoie de mail suite à une validation d’absence
 
-## Code d’identification : 003
+## Code d’identification : 003 - FAIT
 Titre : Bouton de navigation vers la page planning
 
-## Code d’identification : 004 - FAIT
+## Code d’identification : 004 
 Titre : Notification à l’approche de la date butoir
 
 ## Code d’identification : 005
