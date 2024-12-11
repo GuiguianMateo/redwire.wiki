@@ -1,6 +1,6 @@
 # Backlog
 
-## Code d’identification : 001
+## Code d’identification : 001 - FAIT
 Titre : Envoie de mail suite à un refus d’absence
 
 ## Code d’identification : 002
@@ -9,7 +9,7 @@ Titre : Envoie de mail suite à une validation d’absence
 ## Code d’identification : 003
 Titre : Bouton de navigation vers la page planning
 
-## Code d’identification : 004
+## Code d’identification : 004 - FAIT
 Titre : Notification à l’approche de la date butoir
 
 ## Code d’identification : 005
