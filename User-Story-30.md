@@ -1,4 +1,4 @@
-# User Story 030 : Notification par mail pour les absences critiques
+# Notification par mail pour les absences critiques
 
 ## Identification :
 030
