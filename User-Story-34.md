@@ -7,7 +7,7 @@
 6
 ## Description :
 
-En tant que resPOnsabLe, je veux recevoir un rappel automatique par mail des périodes sensibles à venir
+En tant que responsable, je veux recevoir un rappel automatique par mail des périodes sensibles à venir
 Afin de m’assurer que mon équipe est bien préparée.
 ## Règle de gestion :
 
