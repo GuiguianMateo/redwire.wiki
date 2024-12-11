@@ -1,4 +1,4 @@
-# User Story 031 : Création de périodes ou jours sensibles
+# Création de périodes ou jours sensibles
 
 ## Identification :
 031
