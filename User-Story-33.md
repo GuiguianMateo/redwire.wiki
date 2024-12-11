@@ -1,23 +1,23 @@
-# Affichage des périodes sensibles
-
+# Historique des absences refusées
 ## Identification :
-008
+
+033
 ## Titre :
 
-Affichage des périodes sensibles
+Historique des absences refusées
 ## Valeurs métier :
 
-5
-### Description :
+4
+## Description :
 
 En tant qu’utilisateur,
-Je veux voir les périodes sensibles marquées sur le planning
-Afin de mieux planifier mes absences.
-### Règle de gestion :
+Je veux voir un historique de mes demandes d’absence refusées
+Afin de comprendre les motifs et d’anticiper pour mes prochaines demandes.
+## Règle de gestion :
 
-Les périodes sensibles doivent être mises en évidence (par exemple, avec une couleur ou un symbole).
-L’utilisateur peut survoler ou cliquer sur la période pour voir un résumé de son importance.
+Les absences refusées doivent être consultables dans une section dédiée.
+Chaque refus doit afficher la date, le motif, et la période concernée.
 
-### Critère d'acceptation :
+## Critère d'acceptation :
 
-Les périodes sensibles sont visibles sur l’interface utilisateur, distinctes des autres périodes.
+Une section "Historique des absences refusées" est disponible avec tous les détails requis.
