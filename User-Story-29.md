@@ -1,4 +1,4 @@
-# User Story 029: Archivage des absences anciennes
+# Archivage des absences anciennes
 
 ## Identification :
 029
