@@ -20,4 +20,4 @@ Une notification est envoyée au remplaçant une fois l’absence validée.
 
 ### Critère d'acceptation :
 
-Lorsqu’une absence est validée, le remplaçant désigné est informé automatiquement.
+Lorsqu’une absence est validée, le remplaçant désigné est informé par mail automatiquement.
