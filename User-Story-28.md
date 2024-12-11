@@ -1,12 +1,8 @@
-# User Story 028: Vue consolidée des absences par équipe
+# Vue consolidée des absences par équipe
 
 ## Identification : 
 
 028
-
-## Titre : 
-
-Vue consolidée des absences par équipe
 
 ## Valeurs métier : 
 
